@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "AML-Detection: GraphSAGE with continual learning and dual explainability for anti-money laundering on the IBM AML LI-Small dataset"
+authors:
+  - family-names: "Hargura"
+    given-names: "Asmaa Abubakar"
+    orcid: "https://orcid.org/0009-0002-8758-9198"
+  - family-names: "Obuhuma"
+    given-names: "James"
+    orcid: "https://orcid.org/0000-0002-1360-4562"
+  - family-names: "Wanjoya"
+    given-names: "Anthony Kibira"
+    orcid: "https://orcid.org/0009-0009-7609-4318"
+license: MIT
+repository-code: "https://github.com/asmaa199/AML-Detection"
